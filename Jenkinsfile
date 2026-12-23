@@ -4,15 +4,15 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building V3'
-                sh 'date'
-                sh 'whoami'
-                sh 'pwd'
+                bat 'date /t'
+                bat 'whoami'
+                bat 'cd'
             }
         }
         stage('Test') {
             steps {
                 echo 'Testing V3'
-                sh 'ls -la'
+                bat 'dir'
             }
         }
         stage('Deploy') {
