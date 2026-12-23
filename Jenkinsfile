@@ -3,21 +3,21 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building V3'
-                bat 'date /t'
-                bat 'whoami'
-                bat 'cd'
+                echo 'Building V4'
+                bat 'dotnet --version'
+                bat 'docker --version'
+                bat 'kubectl version --client'
             }
         }
         stage('Test') {
             steps {
-                echo 'Testing V3'
+                echo 'Testing V4'
                 bat 'dir'
             }
         }
         stage('Deploy') {
             steps {
-                echo 'Deploying V3'
+                echo 'Deploying V4'
             }
         }
     }
