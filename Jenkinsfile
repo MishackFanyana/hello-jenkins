@@ -3,17 +3,21 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building from GitHub! V2'
+                echo 'Building V3'
+                sh 'date'
+                sh 'whoami'
+                sh 'pwd'
             }
         }
         stage('Test') {
             steps {
-                echo 'Testing from GitHub! V2'
+                echo 'Testing V3'
+                sh 'ls -la'
             }
         }
         stage('Deploy') {
             steps {
-                echo 'Deploying from GitHub! V2'
+                echo 'Deploying V3'
             }
         }
     }
